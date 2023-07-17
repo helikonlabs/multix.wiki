@@ -1,7 +1,7 @@
 # Multix SDK
 
 ## How to make multisig calls compatible with Multix  
-As you may know, when making a multisig transaction using conventional tools such as Polkadot.js/apps, users need to copy the "encoded call data" and send it to other signatories for them to verify and sign. Multix enhance the user experience in that it will display the multisig transaction directly to users, if the call has originally been made using Multix. Now you may want to submit this call programmatically, and let users see, verify and approve this transaction in Multix.
+As you may know, when making a multisig transaction using conventional tools such as Polkadot.js/apps, users need to copy the "encoded call data" and send it to other signatories for them to verify and sign. Multix enhances the user experience as it will display the multisig transactions directly to users, if the call has originally been made using Multix. Now you may want to submit this call programmatically, and let users see, verify and approve this transaction in Multix.
 
 
 ## Where and how are multisig transactions saved
