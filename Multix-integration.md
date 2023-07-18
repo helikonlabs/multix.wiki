@@ -21,4 +21,5 @@ Multix takes a different path to enhance and improve the multisig user experienc
 With the Multix approach, you unlock the power of on-chain storage for your multisig transactions. This approach improves transaction visibility and control, providing users with a more intuitive and efficient experience. With Multix, you can easily see the details of the transactions you are signing, mitigating potential risks associated with limited visibility. Additionally, the need for extensive off-chain coordination is eliminated, simplifying the multisig process and reducing complexity.
 
 **TL;DR**
+
 To make a multisig transaction compatible with Multix, the first proposer should initiate it with `multisig.asMulti`.
