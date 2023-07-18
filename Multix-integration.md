@@ -1,5 +1,3 @@
-# Multix integration
-
 Multix enhances the user experience of making multisig transactions within the Polkadot/Kusama ecosystem. It offers a more intuitive and efficient approach compared to traditional methods. With Multix, users can conveniently manage multisig transactions directly within the interface, eliminating the need for manual call data sharing.
 
 This guide provides insight on how to make your multisig calls compatible with the Multix UI without the need of any SDK or third-party API, enabling transaction visibility, verification, and approval within the interface.
