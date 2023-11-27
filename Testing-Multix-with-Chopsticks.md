@@ -1,6 +1,6 @@
 
 ## 1. Remove any pre-existing Chopsticks Database Files
-Navigate to the root directory and delete the following files:
+Navigate to the root directory and delete the following files if they exist:
 
 ```
 db.sqlite
