@@ -5,3 +5,4 @@ Welcome to the Multix wiki!
 - [Connect Dapps to Multix using WalletConnect v2](https://github.com/ChainSafe/Multix/wiki/Connect-Dapps-to-Multix-using-WalletConnect-v2)
 - [Multix integration - no api required!](https://github.com/ChainSafe/Multix/wiki/Multix-integration)
 - [Why can't Multix find my account?](https://github.com/ChainSafe/Multix/wiki/Why-can't-Multix-find-my-account%3F)
+- [How to delete a pure proxy](https://github.com/ChainSafe/Multix/wiki/How-to-delete-a-pure-proxy)
