@@ -3,7 +3,12 @@
 If you are 100% certain about what you are doing and fully understand the consequences of deleting a pure proxy, read on.
 Otherwise, feel free to ask for more information by opening an issue in this repo.
 
-Pure proxies are non-deterministic. If you create a pure proxy with an account and later kill this pure, subsequently calling `proxy.createPure` will _**not**_ result in the creation and control of the same pure. Therefore, it is strongly advised to not kill pure proxies.
+Pure proxies are non-deterministic. If you create a pure proxy with an account and later kill this pure, subsequently calling `proxy.createPure` will _**not**_ result in the creation and control of the same pure. Therefore, it is strongly advised to **not** kill pure proxies. If you still want to do it, please make sure that:
+- the pure doesn't hold any more asset (DOT, or any other asset)
+- you do not have any identity set. Remove it before killing the pure
+- you do not hold any NFT.
+
+Once the pure proxy is killed, you will not be able to perform any action with it.
 
 ## How to kill a pure proxy
 
