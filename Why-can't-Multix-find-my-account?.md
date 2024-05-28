@@ -1,3 +1,9 @@
+### Make sure Multix is only connected with 1 extension
+A known issue may appear in case you have several wallets in your browser.
+Make sure that you have only 1 wallet extension connected to Multix
+![image](https://github.com/ChainSafe/Multix/assets/33178835/2cbc73bb-05c7-468a-b590-c0c5ceee095b)
+
+
 ### Make sure Multix is authorized in your extension
 #### On Polkadot-js extension
 - Navigate to the Setting > Manage Website Access
