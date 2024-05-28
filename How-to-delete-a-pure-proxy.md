@@ -29,5 +29,5 @@ Now you call with the pure proxy, the "Manual extrinsic": `proxy.killPure`, and 
 - Proxy type found in 4.
 - Index found in 5.
 - Block number found in 2.
-- Extrinsic: index 3.
+- Extrinsic index found in 3.
 
