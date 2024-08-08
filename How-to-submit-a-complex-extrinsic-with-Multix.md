@@ -11,7 +11,7 @@ Head to [Polkadot.js.org/apps > Developer > Extrinsics](https://polkadot.js.org/
 
 ## 2. Copy the "encoded call data"
 
-This call data is the information about the call itself, it does not contain the sender. Be carefully to copy the "encoded call data", **not the call hash**.
+This call data is the information about the call itself, it does not contain the sender. Make sure to copy the "encoded call data", **not the encoded call hash**.
 
 ## 3. Go to Multix
 
