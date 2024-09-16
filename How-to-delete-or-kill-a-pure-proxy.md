@@ -16,11 +16,11 @@ Only the pure proxy itself is allowed to make the call `proxy.killPure` to delet
 In Multix, you can call any arbitrary extrinsic with a pure proxy, including `proxy.killPure`, to delete the link between a pure proxy and every one of its controllers. Here is an explanation of the parameters of this function:
 
 Use a block explorer to find the following information:  
-`1.` The account you created the pure proxy from. It could be the multisig behind the pure, or another  
+`1.` The account you created the pure proxy from. It could be the multisig behind the pure, or another account.
 `2.` and `3.` The block height it was created at and the extrinsic index in the block. On most block explorers, you will see the extrinsic ID listed as something along the lines of "xxxxxxx-y". xxxxxxx is the block height (block number), and y is the extrinsic index. In the image below, the block number is 19717955, and the extrinsic index is 2.  
 `4.` The type of proxy  
 `5.` The index (it is 0 if it was created with Multix)  
-![image](https://github.com/ChainSafe/Multix/assets/33178835/5f231b59-117e-4567-90c4-97f65cf04814)
+![Selection_1236](https://github.com/user-attachments/assets/1016f3fd-ef44-41e1-b0f1-e734dcd6d178)
 
 
 Now you call with the pure proxy, the "Manual extrinsic": `proxy.killPure`, and the following parameters:
