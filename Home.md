@@ -1,5 +1,6 @@
 Welcome to the Multix wiki!
 
+- [When to use a Pure proxy with a Multisig?](https://github.com/ChainSafe/Multix/wiki/When-to-use-a-Pure-proxy-with-a-Multisig)
 - [How to go from a simple multisig to a flexible multisig (with pure proxy)](https://github.com/ChainSafe/Multix/wiki/How-to-go-from-a-simple-multisig-to-a-flexible-multisig-(with-pure-proxy))
 - [Why are funds reserved?](https://github.com/ChainSafe/Multix/wiki/Why-are-funds-reserved%3F)
 - [How to submit a complex extrinsic with Multix](https://github.com/ChainSafe/Multix/wiki/How-to-submit-a-complex-extrinsic-with-Multix)
