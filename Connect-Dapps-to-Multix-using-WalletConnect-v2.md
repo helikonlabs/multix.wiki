@@ -1,20 +1,20 @@
 This page will show you how to connect Dapps to your multisig accounts from Multix. The Dapps must support WalletConnect v2.
 
-What this page will **not** show you, is how to connect say your mobile accounts to Multix. This is not supported yet. You can still visit Multix with a mobile browser to use it with your mobile accounts.
+What this page will **not** show you, is how to connect say your mobile accounts to Multix.
 
 ## Use your Multisig accounts on any Dapp
 
-As a multisig user, you might want to use either your multisig account or the pure proxy that it controls for complex interactions. This is now possible as long as the Dapp you are using supports WalletConnect v2. For instance, HydraDX DEX supports this. This tutorial will take this Dapp as a base, but you can follow the same flow with any other Dapp.
+As a multisig user, you might want to use either your multisig account or the pure proxy that it controls for complex interactions. This is now possible as long as the Dapp you are using supports WalletConnect v2. For instance, Hydration DEX supports this. This tutorial will take this Dapp as a base, but you can follow the same flow with any other Dapp.
 
 ### Connect the Dapp with Multix
 
-- Visit the Dapp you want to use. In our case https://app.hydradx.io/trade
+- Visit the Dapp you want to use. In our case https://app.hydration.net/trade/swap
 - Choose WalletConnect as the method to connect your accounts.
 - You will be presented with a QR Code  
 ![image](https://github.com/ChainSafe/Multix/assets/33178835/37e748b9-2f51-4b0f-b2c1-e92677f1c07a)
 
 - You need to click the copy button above the QR code. This will copy the WalletConnect key to your clipboard
-- Now, navigate to Multix and ensure you're on the correct network. In our case HydraDX
+- Now, navigate to Multix and ensure you're on the correct network. In our case Hydration
 - From the top account selector, select the multisig/pure that you want to connect.
 - Go to Settings > WalletConnect
 - Paste the WalletConnect key that you copied previously. It starts with `wc:...`
@@ -28,7 +28,7 @@ As a multisig user, you might want to use either your multisig account or the pu
 ### Submit a multisig transaction from a Dapp
 
 - The Dapp should display your multisig/pure. You can use the Dapp as you normally would, in our case we will do a swap
-- When you need to sign a transaction, you need to be aware that the signing will happen on Multix. In our example case, the Dapp is telling us to "sign using your wallet extension". But we will actually sign this on Multix.  
+- When you need to sign a transaction, you need to be aware that the signing will happen on Multix. In our example case, the Dapp is telling us to "sign using your wallet extension" or it may even error out, but as long as you have a signing request on Multix, it's fine. We will sign this on Multix.  
 ![image](https://github.com/ChainSafe/Multix/assets/33178835/2c94415c-a6a3-4ffa-b510-6b0f92a20f98)
 - Navigate to Multix, where you should see a modal displaying the exact same information
 ![image](https://github.com/ChainSafe/Multix/assets/33178835/0a2e73db-8487-4f18-b006-2552c361f18c)
